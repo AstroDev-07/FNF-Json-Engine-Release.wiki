@@ -21,6 +21,7 @@ to edit the main menu, you can access ```modfiles/json/Menu```
 ```
 
 ```BackGround```: Refers to the intial background.
+
 ```BackGroundMagenta```: refers to the flash image when an item is selected, i reccomend you keep it the same as ```BackGround```.
 
 # MenuOptions.json
